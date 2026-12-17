@@ -1,0 +1,5 @@
+.button_disabled, .button_disabled:hover {
+  color: #52647a;
+  background: #e7edf5;
+  cursor: not-allowed;
+}

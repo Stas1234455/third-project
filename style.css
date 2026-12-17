@@ -1,0 +1,25 @@
+@import url("button.css");
+@import url("button_disabled/button_disabled.css");
+
+body {
+  margin: 0;
+  background: #edf3fa;
+  color: #12274a;
+  font: 18px/1.55 Arial, sans-serif;
+}
+main {
+  max-width: 680px;
+  margin: 5vh auto;
+  padding: clamp(20px, 5vw, 64px);
+  background: white;
+  border-radius: 24px;
+}
+header, footer { color: #48617e; font-size: 16px; }
+header { display: flex; justify-content: space-between; align-items: center; }
+b { color: #b33816; font-size: 24px; }
+h1 { font-size: clamp(34px, 6vw, 60px); line-height: 1.05; letter-spacing: -.04em; }
+h2 { font-size: 22px; }
+span, pre { font-family: monospace; color: #104eb3; }
+pre { padding: 16px; background: #edf3fa; border-radius: 10px; }
+details { margin: 24px 0 12px; }
+footer { border-top: 1px solid #dbe4ef; margin-top: 32px; padding-top: 20px; }

@@ -1,12 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <title>Document</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Продвинутый Git — Практическая работа № 14</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Меня будут сравнивать?</h1>
-  <h2>Изменения в Git</h2>
-  <p>Сравнить рабочий файл с индексом можно командой <span>git diff</span>.</p>
+  <main>
+    <header>Практическая работа № 14 <b>Git</b></header>
+    <h1>Меня будут сравнивать?</h1>
+    <h2>Что изменилось в index.html?</h2>
+    <p>После добавления заголовка <span>git diff</span> показывает новую строку. После команды <span>git add -A</span> это изменение уже в индексе.</p>
+    <details>
+      <summary class="button">Показать команду для индекса</summary>
+      <pre>git diff --staged</pre>
+      <p>Команда сравнивает индекс с последним коммитом. Так можно проверить, что войдёт в следующий коммит.</p>
+    </details>
+    <button type="button" class="button button_disabled" disabled>Нет новых изменений</button>
+    <footer>Маракуца С. А. · Группа 301</footer>
+  </main>
 </body>
 </html>

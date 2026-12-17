@@ -1,0 +1,11 @@
+.button {
+  width: fit-content;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 10px;
+  font: 600 16px/1.4 Arial, sans-serif;
+  color: white;
+  background: #1756bf;
+  cursor: pointer;
+}
+.button:hover { background: #103d88; }
